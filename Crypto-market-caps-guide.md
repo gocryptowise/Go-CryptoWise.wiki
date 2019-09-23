@@ -1,0 +1,1 @@
+You might have heard or read somewhere about what is a crypto market cap, and you want to find out what it means? Don’t look any further because this guide about [crypto market caps](https://gocryptowise.com/what-is-a-crypto-market-cap-all-you-need-to-know/) will give you all the answers to what it means, and why you should pay attention to it.
